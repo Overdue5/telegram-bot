@@ -1,0 +1,9 @@
+.git
+.gitignore
+*.md
+*.bat
+*.ps1
+__pycache__
+*.pyc
+.gif
+Dockerfile
